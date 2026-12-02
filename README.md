@@ -71,17 +71,27 @@ I picked **9 features** from the PRD.
 All tests were run in Google Chrome (desktop at 1280px and mobile at 375px width).
 Screenshots are in `docs/screenshots/`.
 
-### Feature checklist
+### Screenshot Checklist
 
-- [x] F01 Home page shows 3 featured projects, 5 category tiles and the 3 latest posts
-- [x] F02 Clicking a category opens Browse with that category already picked
-- [x] F03 Search matches words in the title, description and tags (not case sensitive)
-- [x] F04 Filter by category and difficulty, sort by newest, most helpful and cost
-- [x] F05 Detail page shows facts, materials table with total, steps and safety warning
-- [x] F06 Form checks every field, shows error messages, and shows a preview when valid
-- [x] F08 Hamburger menu on mobile, normal menu on desktop, Escape closes the menu
-- [x] F12 Helpful vote goes up by 1, can be removed, and stays after refresh
-- [x] F16 Save and remove projects, list them on the Saved page
+| Screenshot filename | What it demonstrates |
+|---|---|
+| `browse-page.png` | Browse page displaying available DIY projects. |
+| `category-kitchen.png` | Filtering projects by the Kitchen category. |
+| `cost-high-to-low.png` | Sorting projects by cost from highest to lowest. |
+| `cost-low-to-high.png` | Sorting projects by cost from lowest to highest. |
+| `difficulty-filter.png` | Filtering projects by difficulty level. |
+| `form-validation.png` | Form validation messages for missing or incorrect fields. |
+| `keyword-search.png` | Searching for projects using keywords. |
+| `materials cost breakdown.png` | Individual material costs and total project cost. |
+| `mobile-layout.png` | Responsive layout on a mobile screen. |
+| `mobile-navigation.png` | Mobile navigation menu. |
+| `project-details.png` | Project description, difficulty, time and instructions. |
+| `saved-project.png` | Saving a project using the save button. |
+| `saved-projects-page.png` | Saved page displaying bookmarked projects. |
+| `tip-preview.png` | Preview of a submitted DIY tip. |
+| `tip-preview2.png` | Additional tip preview evidence. |
+| `vote increase.png` | Helpful vote count increasing. |
+| `vote increase 2.png` | Additional helpful voting evidence. |
 
 ### Test table
 
