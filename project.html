@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project | HomeHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Home<span>Hub</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-text">Menu</span>
+      </button>
+      <nav aria-label="Main">
+        <ul id="main-nav" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="submit.html">Share a tip</a></li>
+        <li><a href="saved.html">Saved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <p><a href="browse.html">&larr; Back to all projects</a></p>
+    <article id="project-detail" class="detail"></article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>HomeHub student prototype. All posts, names and votes are mock data. Logins, votes and saves are not real or permanent.</p>
+      <p>Images are simple placeholder graphics (own work).</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>

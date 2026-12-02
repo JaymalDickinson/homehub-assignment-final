@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeHub | Home improvement ideas from the community</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Home<span>Hub</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-text">Menu</span>
+      </button>
+      <nav aria-label="Main">
+        <ul id="main-nav" class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="submit.html">Share a tip</a></li>
+        <li><a href="saved.html">Saved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <h1>Real home improvement tips from real homeowners</h1>
+      <p>HomeHub is a place to share DIY projects, quick fixes and ideas for your home. Find a project, see what it costs and learn from people who have done it.</p>
+      <form class="hero-search" action="browse.html" method="get" role="search">
+        <label for="hero-q">Search tips and projects</label>
+        <div class="search-row">
+          <input type="search" id="hero-q" name="q" placeholder="e.g. tap, shelves, garden">
+          <button type="submit" class="btn">Search</button>
+        </div>
+      </form>
+    </section>
+
+    <section aria-labelledby="cat-heading">
+      <h2 id="cat-heading">Browse by room</h2>
+      <ul id="category-list" class="cat-grid"></ul>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Most helpful projects</h2>
+      <div id="featured-list" class="card-grid"></div>
+    </section>
+
+    <section aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest posts</h2>
+      <div id="latest-list" class="card-grid"></div>
+    </section>
+
+    <section class="cta">
+      <h2>Done a project you are proud of?</h2>
+      <p><a class="btn" href="submit.html">Share your tip</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>HomeHub student prototype. All posts, names and votes are mock data. Logins, votes and saves are not real or permanent.</p>
+      <p>Images are simple placeholder graphics (own work).</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

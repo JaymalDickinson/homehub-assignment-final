@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share a tip | HomeHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Home<span>Hub</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-text">Menu</span>
+      </button>
+      <nav aria-label="Main">
+        <ul id="main-nav" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse</a></li>
+        <li><a href="submit.html" aria-current="page">Share a tip</a></li>
+        <li><a href="saved.html">Saved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Share a tip or project</h1>
+    <p>Fill in the form to see a preview of your post. This is a prototype, so your tip is <strong>not saved or sent anywhere</strong>.</p>
+
+    <div id="form-errors" class="error-summary" role="alert" hidden></div>
+
+    <form id="tip-form" class="tip-form" novalidate>
+      <div class="field">
+        <label for="tip-title">Title</label>
+        <input type="text" id="tip-title" name="title" aria-describedby="tip-title-error">
+        <p class="error" id="tip-title-error"></p>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="tip-category">Category</label>
+          <select id="tip-category" name="category" aria-describedby="tip-category-error">
+            <option value="">Choose one</option>
+          </select>
+          <p class="error" id="tip-category-error"></p>
+        </div>
+        <div class="field">
+          <label for="tip-difficulty">Difficulty</label>
+          <select id="tip-difficulty" name="difficulty" aria-describedby="tip-difficulty-error">
+            <option value="">Choose one</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+          <p class="error" id="tip-difficulty-error"></p>
+        </div>
+        <div class="field">
+          <label for="tip-cost">Rough cost (£)</label>
+          <input type="number" id="tip-cost" name="cost" min="0" max="10000" step="1" inputmode="numeric" aria-describedby="tip-cost-error">
+          <p class="error" id="tip-cost-error"></p>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="tip-summary">Short description</label>
+        <textarea id="tip-summary" name="summary" rows="4" aria-describedby="tip-summary-hint tip-summary-error"></textarea>
+        <p class="hint" id="tip-summary-hint">20 to 300 characters.</p>
+        <p class="error" id="tip-summary-error"></p>
+      </div>
+
+      <div class="field checkbox">
+        <input type="checkbox" id="tip-needs-pro" name="needs-pro">
+        <label for="tip-needs-pro">This job needs a professional (gas, electrical or structural work)</label>
+      </div>
+
+      <div class="field checkbox">
+        <input type="checkbox" id="tip-agree" name="agree" aria-describedby="tip-agree-error">
+        <label for="tip-agree">This tip is my own and has no personal details in it</label>
+      </div>
+      <p class="error" id="tip-agree-error"></p>
+
+      <button type="submit" class="btn">Preview my tip</button>
+    </form>
+
+    <section id="preview" class="preview" tabindex="-1" hidden aria-labelledby="preview-heading">
+      <h2 id="preview-heading">Preview</h2>
+      <p>This is how your tip would look. It has not been saved.</p>
+      <div id="preview-card" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>HomeHub student prototype. All posts, names and votes are mock data. Logins, votes and saves are not real or permanent.</p>
+      <p>Images are simple placeholder graphics (own work).</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/submit.js"></script>
+</body>
+</html>
