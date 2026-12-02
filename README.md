@@ -1,7 +1,7 @@
 # HomeHub - Front-end Prototype (Assessment 1)
 
 **Student:** Jaymal Dickinson /  2012017
-**Repository link:** https://github.com/126rightkick/homehubassignment
+**Repository link:** 
 
 ---
 
